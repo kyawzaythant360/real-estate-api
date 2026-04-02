@@ -1,0 +1,9 @@
+LISTING_STATES = {
+    "DRAFT",
+    "PENDING_VERIFICATION",
+    "ACTIVE",
+    "UNDER_OFFER",
+    "SOLD",
+    "RENTED",
+    "ARCHIVED",
+}
